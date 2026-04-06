@@ -1,0 +1,6 @@
+name: GlowMOD
+version: 1.0.0
+main: dev.glowmod.GlowTeamPlugin
+api-version: "1.20"
+
+depend: [ProtocolLib, Geyser-Spigot, floodgate]
